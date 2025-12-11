@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tienda Navideña de Samuel</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Tienda online de productos navideños con adornos, luces, árboles y más.">
+    <meta name="keywords" content="navidad, decoraciones, tienda navideña, luces navidad, regalos">
+    <meta name="author" content="Samuel">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1 id="titulo">Tienda Navideña de Samuel</h1>
+    </header>
+
+    <!-- MENÚ FLOTANTE -->
+    <nav id="menu-flotante">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#tabla">Tabla</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="panel">
+            <h2>Bienvenido a Navidad Mágica</h2>
+            <p>
+                Tu tienda especializada en todo lo necesario para vivir unas fiestas inolvidables.
+                Aquí encontrarás adornos, luces, árboles, regalos y mucho más.
+            </p>
+        </section>
+
+        <!-- SECCIÓN PRODUCTOS (TARJETAS) -->
+        <section id="productos" class="panel">
+            <h2>Productos Destacados</h2>
+
+            <div class="contenedor-productos">
+
+                <!-- TARJETA 1 -->
+                <div class="tarjeta">
+                    <span class="etiqueta">Nuevo</span>
+                    <img src="SRC/arbol.jpg" alt="Árbol de Navidad verde 1.8m" class="img-producto">
+                    <h3>Árbol de Navidad 1.8m</h3>
+                    <p>Árbol artificial premium con soporte incluido.</p>
+                    <p class="precio">59.99 €</p>
+                    <button class="boton compra">Comprar</button>
+                </div>
+
+                <!-- TARJETA 2 -->
+                <div class="tarjeta">
+                    <span class="etiqueta">Oferta</span>
+                    <img src="SRC/luces.jpg" alt="Luces LED cálidas navideñas" class="img-producto">
+                    <h3>Luces LED</h3>
+                    <p>Guirnalda de 10 metros, luz cálida.</p>
+                    <p class="precio">12.99 €</p>
+                    <button class="boton compra">Comprar</button>
+                </div>
+
+                <!-- TARJETA 3 -->
+                <div class="tarjeta">
+                    <span class="etiqueta">TOP</span>
+                    <img src="SRC/adornos.jpg" alt="Adornos navideños rojos y dorados" class="img-producto">
+                    <h3>Pack de Adornos</h3>
+                    <p>20 esferas rojas y doradas.</p>
+                    <p class="precio">10.00 €</p>
+                    <button class="boton compra">Comprar</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TABLA (REQUISITO) -->
+        <section id="tabla" class="panel">
+            <h2>Tabla de Productos</h2>
+
+            <table id="tabla-productos">
+                <caption>Listado de productos navideños</caption>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Descripción</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Árbol 1.8m</td>
+                        <td>Árbol verde clásico con soporte.</td>
+                        <td>59.99 €</td>
+                        <td>12</td>
+                    </tr>
+                    <tr>
+                        <td>Luces LED</td>
+                        <td>Guirnalda de 10m con luz cálida.</td>
+                        <td>12.99 €</td>
+                        <td>35</td>
+                    </tr>
+                    <tr>
+                        <td>Pack Adornos</td>
+                        <td>20 esferas rojas y doradas.</td>
+                        <td>10.00 €</td>
+                        <td>50</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="panel">
+            <h2>Sobre Nosotros</h2>
+            <p>
+                Somos una tienda dedicada a traer la magia de la Navidad directamente a tu hogar,
+                con productos de máxima calidad y una atención personalizada.
+            </p>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section id="contacto" class="panel">
+            <h2>Contáctanos</h2>
+            <p>Completa el formulario y te responderemos lo antes posible.</p>
+
+            <form action="procesar.php" method="post">
+
+                <label>Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label>Correo Electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label>Asunto</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label>Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+                <button type="submit" class="btn">Enviar</button>
+                <button type="reset" class="btn sec">Borrar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Tienda Navideña de Samuel</p>
+    </footer>
+
+</body>
+</html>
